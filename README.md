@@ -10,7 +10,7 @@ To understand how RNN learns patterns from sequential information and uses previ
 - Python
 - NumPy
 - Pandas
-- TensorFlow / Keras (if used)
+- TensorFlow / Keras 
 - Matplotlib
 - Google Colab
 
